@@ -13,6 +13,5 @@ source:
   id: pkg:npm/@delance/runtime@latest
 
 bin:
-  # pylance: npm:delance-langserver
   # pylance: node:node_modules/azure-pipelines-language-server/out/server.js
-  pylance: node_modules/@delance/runtime/langserver.cjs
+  pylance: npm:delance-langserver
